@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.0"
+  version: "0.3.0"
 
 package:
   name: qiskit-mitigation
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/q/qiskit-mitigation/qiskit_mitigation-${{ version }}.tar.gz
-  sha256: cff6f2be4d169ec031dac41631762c042ef1ff3d2378f480c7ba6086c957f375
+  sha256: d9009337b49d2a5c9ff2ab8dc21b2a6d98f0aa91e107c1b7c8c3a534d68ee6cd
 
 build:
   number: 0
